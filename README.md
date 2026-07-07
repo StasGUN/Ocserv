@@ -1,2 +1,1 @@
-# Ocserv
-Automated script for installing ocserv and obtaining Let's Encrypt certificates.
+Скрипт автоматической установки OCServ 1.5.0. Скрипт предназначен 
