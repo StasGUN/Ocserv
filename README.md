@@ -12,7 +12,7 @@
 <br>Установка в 3 команды:
 <br>Скачиваем скрипт:
 ```
-wget  https://github.com/StasGUN/Ocserv/blob/main/install-ocserv-1.5.0.sh
+wget  https://raw.githubusercontent.com/stasgun/ocserv/master/install-ocserv-1.5.0.sh
 ```
 <br> Выдаём права:
 ```
@@ -54,7 +54,7 @@ The script installs:
 <br>Installation in 3 commands:
 <br>Download the script:
 ```
-wget  https://github.com/StasGUN/Ocserv/blob/main/install-ocserv-1.5.0en.sh
+wget  https://raw.githubusercontent.com/stasgun/ocserv/master/install-ocserv-1.5.0en.sh
 ```
 <br> We issue rights:
 ```
