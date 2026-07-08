@@ -94,7 +94,7 @@ echo -e "${GREEN}"
 echo "  ==============================================================="
 echo "   Установщик OpenConnect VPN Server (ocserv) ${OCSERV_VERSION}"
 echo "   для Ubuntu / Debian"
-echo "   https://github.com/StasGUN/Ocserv
+echo "   Автор: StasGUN — https://github.com/StasGUN/Ocserv
 echo "  ==============================================================="
 echo -e "${NC}"
 
@@ -331,7 +331,7 @@ max-ban-score = 80
 ban-reset-time = 1200
 cookie-timeout = 86400
 deny-roaming = false
-rekey-time = 172800
+rekey-time = 86400
 rekey-method = ssl
 persistent-cookies = true
 
