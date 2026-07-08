@@ -94,6 +94,7 @@ echo -e "${GREEN}"
 echo "  ==============================================================="
 echo "   Установщик OpenConnect VPN Server (ocserv) ${OCSERV_VERSION}"
 echo "   для Ubuntu / Debian"
+echo "   https://github.com/StasGUN/Ocserv
 echo "  ==============================================================="
 echo -e "${NC}"
 
