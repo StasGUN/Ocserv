@@ -62,7 +62,7 @@ chmod +x install-ocserv-1.5.0en.sh
 ```
 <br> Startup creaking:
 ```
-bash install-ocserv-1.5.0.sh
+bash install-ocserv-1.5.0en.sh
 ```
 <br>_______________________________
 <br>Creating a user:
