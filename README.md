@@ -54,7 +54,7 @@ The script installs:
 <br>Installation in 3 commands:
 <br>Download the script:
 ```
-wget  https://raw.githubusercontent.com/stasgun/ocserv/master/install-ocserv-1.5.0en.sh
+wget  https://raw.githubusercontent.com/stasgun/ocserv/master/install-ocserv-1.5.0.sh
 ```
 <br> We issue rights:
 ```
