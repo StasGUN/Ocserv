@@ -58,11 +58,11 @@ wget  https://raw.githubusercontent.com/stasgun/ocserv/master/install-ocserv-1.5
 ```
 <br> We issue rights:
 ```
-chmod +x install-ocserv-1.5.0en.sh
+chmod +x install-ocserv-1.5.0.sh
 ```
 <br> Startup creaking:
 ```
-bash install-ocserv-1.5.0en.sh
+bash install-ocserv-1.5.0.sh
 ```
 <br>_______________________________
 <br>Creating a user:
