@@ -1,4 +1,4 @@
-# [РУ] Скрипт установки OCServ 1.5.0 (Openconnect)
+# [РУ] Скрипт установки OCServ 1.6.0 (Openconnect)
 
 Проверено на Ubuntu 24/26, Debian 12/13
 
@@ -12,15 +12,15 @@
 <br>Установка в 3 команды:
 <br>Скачиваем скрипт:
 ```
-wget  https://raw.githubusercontent.com/stasgun/ocserv/master/install-ocserv-1.5.0.sh
+wget  https://raw.githubusercontent.com/stasgun/ocserv/master/install-ocserv-1.6.0.sh
 ```
 <br> Выдаём права:
 ```
-chmod +x install-ocserv-1.5.0.sh
+chmod +x install-ocserv-1.6.0.sh
 ```
 <br> Запускаме скрип:
 ```
-bash install-ocserv-1.5.0.sh
+bash install-ocserv-1.6.0.sh
 ```
 <br>_______________________________
 <br>Создание пользователя:
@@ -40,7 +40,7 @@ ocpasswd -c /etc/ocserv/ocpasswd -u имя_пользовтеля
 ocpasswd -c /etc/ocserv/ocpasswd -d имя_пользовтеля
 ```
 
-# [EN] OCServ 1.5.0 installation script (Openconnect)
+# [EN] OCServ 1.6.0 installation script (Openconnect)
 
 Tested on Ubuntu 24/26, Debian 12/13
 
@@ -54,15 +54,15 @@ The script installs:
 <br>Installation in 3 commands:
 <br>Download the script:
 ```
-wget  https://raw.githubusercontent.com/stasgun/ocserv/master/install-ocserv-1.5.0.sh
+wget  https://raw.githubusercontent.com/stasgun/ocserv/master/install-ocserv-1.6.0.sh
 ```
 <br> We issue rights:
 ```
-chmod +x install-ocserv-1.5.0.sh
+chmod +x install-ocserv-1.6.0.sh
 ```
 <br> Startup creaking:
 ```
-bash install-ocserv-1.5.0.sh
+bash install-ocserv-1.6.0.sh
 ```
 <br>_______________________________
 <br>Creating a user:
